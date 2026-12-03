@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Happy-Monkey-Day/  
 **Repository:** https://github.com/Chandrasen74/Happy-Monkey-Day
 
+![Demo GIF of Happy-Monkey-Day](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Happy-Monkey-Day](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Happy-Monkey-Day` is a HTML/CSS/JavaScript project.
